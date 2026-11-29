@@ -1,6 +1,6 @@
 body{
     background-color: #870606;
-    max-width: 100%;
+    width: 100%;
     margin: 0;
     padding: 0;
 }
@@ -27,7 +27,7 @@ header nav a{
     background-color: #c25c5c;
     justify-content: center;
     align-items: center;
-    font-family: "Spicy Rice", serif;;
+    font-family: "Fascinate", system-ui;
 }
 header nav a:hover{
     background-color: #870606;
@@ -46,22 +46,50 @@ header nav a:hover{
 }
 .overlay-text{
     position: absolute;
-    top: 88%;
+    top: 89%;
     left: 51%;
     transform: translate(-50%, -50%);
-    font-size: 140px;
+    font-size: 110px;
     white-space: nowrap;
     color: #870606;
-    font-family: "Spicy Rice", serif;
+    font-family: "Fascinate", system-ui;
 }
 .About h2{
-    font-family: "Spicy Rice", serif;
+    font-family: "Fascinate", system-ui;
     color: #c25c5c;
+    font-size: 95px;
+    position: absolute;
+    padding-left: 7rem;
+    padding-top: .5rem;
 }
 .About img{
-    display: block;
+    display: flex;
     margin-inline: auto;
+    padding-top: 10rem;
 }
+.About p{
+    font-family:"Yuyu", sans-serif;
+    text-align: center;
+    font-size: 55px;
+    color: #c25c5c;
+    padding: 2rem;
+}
+.Work{
+    background-color: #c25c5c;
+}
+.Work h2{
+    font-family: "Fascinate", system-ui;
+    color: #c25c5c;
+    font-size: 95px;
+    position: absolute;
+    
+}
+.Work img{
+    display: flex;
+    margin-inline: auto;
+    padding-top: 3rem;
+}
+
 
 
 
