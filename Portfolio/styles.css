@@ -125,9 +125,6 @@ footer h3{
     border-radius: 40px;
     background-color: #c25c5c;
     padding: 4px 10px;
-    display: inline-block;
-}
-footer h3 span{
     display: block;
 }
 footer h4{
@@ -145,16 +142,24 @@ footer h2, h3, h4{
     color:#870606;
 }
 @media (min-width:1100px){
+    body{
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
     .hero-container img{
         display: flex;
+        bottom: 5rem;
     }
     .overlay-text{
         display: flex;
-        font-size: 225px;
+        font-size: 245px;
+        top: 80%;
     }
     .About{
         display: flex;
         padding-bottom: 10rem;
+        top: 30rem;
     }
     .About h2{
         font-size: 110px;
@@ -186,8 +191,18 @@ footer h2, h3, h4{
         flex-direction: row;
         width: 33.33%;
     }
+    footer{
+        display: flex;
+        background-image: url(Images/Footer.jpeg);
+        background-size: 100%;
+        right: 0;
+        left: 0;
+        flex-direction: column;
+        justify-content: baseline;
+    }
     footer h2{
-        font-size: 110px;
+        font-size: 110px;  
+        display: block;      
     }
     footer h3{
         font-size: 50px;
@@ -195,8 +210,9 @@ footer h2, h3, h4{
     footer h4{
         font-size: 50px;
     }
-    footer h3, h4{
-        flex-direction: column;
+    footer img{
+        width: 5rem;
+        justify-content: baseline;
     }
 }
 
